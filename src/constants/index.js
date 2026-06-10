@@ -121,20 +121,7 @@ const experiences = [
       "Applied analytics and A/B testing methods to refine UX and boost retention metrics."
     ],
   },
-  {
-    title: "Frontend Developer",
-    company_name: "Freelancer",
-    icon: freelancer,
-    iconBg: "#383E56",
-    date: "January 2019 - December 2024",
-    points: [
-      "Enhanced customer experience, increased improved UI rendering by 40% in just 5 weeks, utilizing web pages.",
-      "Web Performance optimization by 20% using React library, allowing alignment with the business requirements.",
-      "Reduced error rate by 90% in 2 weeks through implementing, React leading to improved digital transformation.",
-      "Improved web applications using lazy loading and reduce size, resulting in 30% faster loading time in 2 weeks.",
-      "Implement codebase review resulting in 20% increase in loading speed, leading to improved user satisfaction "
-    ],
-  },
+ 
   {
     title: "Frontend Developer",
     company_name: "Blitzpools",
